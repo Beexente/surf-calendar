@@ -2,59 +2,59 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:⏱️ Durée : 1h\n🌊 Houle moyenne : 1.0m | Période PIC Calibrée : 14.4s\n💨 Vent moyen : 7 km/h (⬆️)\n📊 MAJ : Quotidienne
-DTEND:20261227T090000Z
-DTSTART:20261227T080000Z
-SUMMARY:🏄‍♂️ Surf Madrague (1.0m - 14.4s | ⬆️ 7km/h)
-UID:4bc134cc-d4ff-4bc9-b4cf-d82ecac733f6@4bc1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏱️ Durée : 8h\n🌊 Houle moyenne : 2.44m | Période PIC Calibrée : 10.4s\n💨 Vent moyen : 10 km/h (↖️)\n📊 MAJ : Quotidienne
-DTEND:20261223T130000Z
-DTSTART:20261223T050000Z
-SUMMARY:🏄‍♂️ Surf Madrague (2.44m - 10.4s | ↖️ 10km/h)
-UID:638d7ce8-1da2-4bee-be5a-23ad8c12e3bb@638d.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏱️ Durée : 1h\n🌊 Houle moyenne : 1.52m | Période PIC Calibrée : 13.1s\n💨 Vent moyen : 8 km/h (⬅️)\n📊 MAJ : Quotidienne
-DTEND:20261225T200000Z
-DTSTART:20261225T190000Z
-SUMMARY:🏄‍♂️ Surf Madrague (1.52m - 13.1s | ⬅️ 8km/h)
-UID:d7e112ac-8191-407d-8dda-a67c804421d2@d7e1.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:⏱️ Durée : 2h\n🌊 Houle moyenne : 1.86m | Période PIC Calibrée : 9.9s\n💨 Vent moyen : 7 km/h (⬅️)\n📊 MAJ : Quotidienne
+DESCRIPTION:⏱️ Durée : 2h\n🌊 Houle moyenne : 1.97m | Période PIC Calibrée : 10.6s\n💨 Vent moyen : 4 km/h (↖️)\n📊 MAJ : Quotidienne
 DTEND:20261223T200000Z
 DTSTART:20261223T180000Z
-SUMMARY:🏄‍♂️ Surf Madrague (1.86m - 9.9s | ⬅️ 7km/h)
-UID:6b75b4fc-4d82-4aaa-85ef-a0c82915bfc4@6b75.org
+SUMMARY:🏄‍♂️ Surf Madrague (1.97m - 10.6s | ↖️ 4km/h)
+UID:7e1bab40-e5a7-48df-ba66-acd64a847ed2@7e1b.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏱️ Durée : 4h\n🌊 Houle moyenne : 1.16m | Période PIC Calibrée : 11.5s\n💨 Vent moyen : 7 km/h (⬅️)\n📊 MAJ : Quotidienne
-DTEND:20261226T110000Z
-DTSTART:20261226T070000Z
-SUMMARY:🏄‍♂️ Surf Madrague (1.16m - 11.5s | ⬅️ 7km/h)
-UID:e00e5b01-d579-4879-9016-cd7e5572d1d7@e00e.org
+DESCRIPTION:⏱️ Durée : 7h\n🌊 Houle moyenne : 1.2m | Période PIC Calibrée : 12.4s\n💨 Vent moyen : 13 km/h (⬅️)\n📊 MAJ : Quotidienne
+DTEND:20261224T130000Z
+DTSTART:20261224T060000Z
+SUMMARY:🏄‍♂️ Surf Madrague (1.2m - 12.4s | ⬅️ 13km/h)
+UID:1ac3d251-58c3-4fe4-bc40-71c55643c94a@1ac3.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏱️ Durée : 2h\n🌊 Houle moyenne : 1.24m | Période PIC Calibrée : 11.6s\n💨 Vent moyen : 7 km/h (⬆️)\n📊 MAJ : Quotidienne
+DESCRIPTION:⏱️ Durée : 1h\n🌊 Houle moyenne : 1.39m | Période PIC Calibrée : 12.9s\n💨 Vent moyen : 11 km/h (↖️)\n📊 MAJ : Quotidienne
+DTEND:20261225T200000Z
+DTSTART:20261225T190000Z
+SUMMARY:🏄‍♂️ Surf Madrague (1.39m - 12.9s | ↖️ 11km/h)
+UID:1014adf5-0621-40a6-b1b3-b5d5436a8f99@1014.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏱️ Durée : 6h\n🌊 Houle moyenne : 2.56m | Période PIC Calibrée : 10.9s\n💨 Vent moyen : 6 km/h (↙️)\n📊 MAJ : Quotidienne
+DTEND:20261223T130000Z
+DTSTART:20261223T070000Z
+SUMMARY:🏄‍♂️ Surf Madrague (2.56m - 10.9s | ↙️ 6km/h)
+UID:d3592ce6-c110-4ae2-97a9-14168b3dc369@d359.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏱️ Durée : 2h\n🌊 Houle moyenne : 1.38m | Période PIC Calibrée : 19.1s\n💨 Vent moyen : 10 km/h (⬅️)\n📊 MAJ : Quotidienne
 DTEND:20261224T200000Z
 DTSTART:20261224T180000Z
-SUMMARY:🏄‍♂️ Surf Madrague (1.24m - 11.6s | ⬆️ 7km/h)
-UID:eb4cdc07-ac3d-461d-a2d9-214aee9c72cd@eb4c.org
+SUMMARY:🏄‍♂️ Surf Madrague (1.38m - 19.1s | ⬅️ 10km/h)
+UID:abf03d8a-9c18-439e-a03f-f439f74a242f@abf0.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏱️ Durée : 8h\n🌊 Houle moyenne : 1.83m | Période PIC Calibrée : 14.4s\n💨 Vent moyen : 11 km/h (⬅️)\n📊 MAJ : Quotidienne
+DESCRIPTION:⏱️ Durée : 8h\n🌊 Houle moyenne : 1.97m | Période PIC Calibrée : 13.9s\n💨 Vent moyen : 11 km/h (⬅️)\n📊 MAJ : Quotidienne
 DTEND:20261225T150000Z
 DTSTART:20261225T070000Z
-SUMMARY:🏄‍♂️ Surf Madrague (1.83m - 14.4s | ⬅️ 11km/h)
-UID:ecec76f5-cb67-4270-906d-c8c82666bf63@ecec.org
+SUMMARY:🏄‍♂️ Surf Madrague (1.97m - 13.9s | ⬅️ 11km/h)
+UID:58e510ac-e258-4b89-b9f0-b5bf3ecf874f@58e5.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:⏱️ Durée : 2h\n🌊 Houle moyenne : 1.31m | Période PIC Calibrée : 9.6s\n💨 Vent moyen : 7 km/h (➡️)\n📊 MAJ : Quotidienne
-DTEND:20261224T140000Z
-DTSTART:20261224T120000Z
-SUMMARY:🏄‍♂️ Surf Madrague (1.31m - 9.6s | ➡️ 7km/h)
-UID:5df922e7-9944-491b-9028-1801822efe7b@5df9.org
+DESCRIPTION:⏱️ Durée : 9h\n🌊 Houle moyenne : 1.24m | Période PIC Calibrée : 11.9s\n💨 Vent moyen : 6 km/h (↗️)\n📊 MAJ : Quotidienne
+DTEND:20261226T160000Z
+DTSTART:20261226T070000Z
+SUMMARY:🏄‍♂️ Surf Madrague (1.24m - 11.9s | ↗️ 6km/h)
+UID:2bc59a63-1cd5-409f-8c64-27cb5cf3871f@2bc5.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:⏱️ Durée : 1h\n🌊 Houle moyenne : 2.8m | Période PIC Calibrée : 10.9s\n💨 Vent moyen : 7 km/h (⬇️)\n📊 MAJ : Quotidienne
+DTEND:20261223T060000Z
+DTSTART:20261223T050000Z
+SUMMARY:🏄‍♂️ Surf Madrague (2.8m - 10.9s | ⬇️ 7km/h)
+UID:16774d2c-b0bd-477f-8249-670600dc9534@1677.org
 END:VEVENT
 END:VCALENDAR
